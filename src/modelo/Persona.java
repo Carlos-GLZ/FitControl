@@ -1,19 +1,23 @@
 package modelo;
 
-import utilidades.Validaciones;
-
 public abstract class Persona {
     private static int siguienteId = 1;
 
     private final int id;
-    private String nombre;
-    private String correo;
+    private final String nombre;
+    private final String correo;
 
     protected Persona(String nombre, String correo) {
-        this.nombre = Validaciones.validarTexto(nombre, "nombre");
-        this.correo = Validaciones.validarCorreo(correo);
-        this.id = siguienteId;
-        siguienteId++;
+        this.nombre = validarTexto(nombre, "nombre");
+        this.correo = validarTexto(correo, "correo");
+        this.id = siguienteId++;
+    }
+
+    protected static String validarTexto(String texto, String campo) {
+        if (texto == null || texto.trim().isEmpty()) {
+            throw new IllegalArgumentException("El " + campo + " es obligatorio.");
+        }
+        return texto.trim();
     }
 
     public final int getId() {
@@ -24,16 +28,8 @@ public abstract class Persona {
         return nombre;
     }
 
-    public void setNombre(String nombre) {
-        this.nombre = Validaciones.validarTexto(nombre, "nombre");
-    }
-
     public String getCorreo() {
         return correo;
-    }
-
-    public void setCorreo(String correo) {
-        this.correo = Validaciones.validarCorreo(correo);
     }
 
     public abstract String obtenerResumen();
