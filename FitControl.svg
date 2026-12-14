@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="1130" viewBox="0 0 1300 1130">
+<defs>
+<marker id="tri" markerWidth="14" markerHeight="14" refX="12" refY="6" orient="auto">
+<path d="M1 1L12 6L1 11Z" fill="white" stroke="#254563"/>
+</marker>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+<path d="M1 1L9 5L1 9" fill="none" stroke="#254563"/>
+</marker>
+<style>text{font:15px 'Segoe UI',sans-serif;fill:#193852}.title{font:bold 20px 'Segoe UI',sans-serif;fill:white}.label{font:15px 'Segoe UI',sans-serif;fill:#006956}</style>
+</defs>
+<rect width="100%" height="100%" fill="#f2f6fa"/>
+<text x="35" y="45" style="font:bold 30px 'Segoe UI',sans-serif">FitControl   /   Diagrama de clases</text>
+<text x="1260" y="44" text-anchor="end">− privado     + público     $ estático     ·     Operaciones principales</text>
+<g transform="translate(35 85)">
+<rect width="320" height="168" fill="white" stroke="#254563"/>
+<rect width="320" height="40" fill="#254563"/>
+<text class="title" x="14" y="27">Main</text>
+<text x="14" y="64">− lector : Scanner</text>
+<text x="14" y="86">− gimnasio : Gimnasio</text>
+<path d="M0 98h320" stroke="#bbcad6"/>
+<text x="14" y="120">+ $ main(args : String[])</text>
+<text x="14" y="142">− iniciar(), usarMenu(), mostrarMenu()</text>
+</g>
+<g transform="translate(460 85)">
+<rect width="380" height="334" fill="white" stroke="#006956"/>
+<rect width="380" height="40" fill="#006956"/>
+<text class="title" x="14" y="27">Gimnasio  {final}</text>
+<text x="14" y="64">− socios : Socio[50]</text>
+<text x="14" y="86">− entrenadores : Entrenador[4]</text>
+<text x="14" y="108">− membresias : Membresia[10]</text>
+<text x="14" y="130">− pagos : Pago[200]</text>
+<text x="14" y="152">− totalSocios, totalEntrenadores : int</text>
+<text x="14" y="174">− totalMembresias, totalPagos : int</text>
+<path d="M0 186h380" stroke="#bbcad6"/>
+<text x="14" y="208">+ registrarSocio(), registrarEntrenador()</text>
+<text x="14" y="230">+ registrarMembresia(), registrarPago()</text>
+<text x="14" y="252">+ asignarMembresia(), eliminarPersona()</text>
+<text x="14" y="274">+ buscarSocioPorId(), buscarSociosPorNombre()</text>
+<text x="14" y="296">+ calcularIngresosCentavos() : long</text>
+<text x="14" y="318">+ contarSociosConMembresia() : int</text>
+</g>
+<g transform="translate(955 85)">
+<rect width="310" height="78" fill="white" stroke="#254563"/>
+<rect width="310" height="40" fill="#254563"/>
+<text class="title" x="14" y="27">Exception</text>
+<path d="M0 54h310" stroke="#bbcad6"/>
+</g>
+<g transform="translate(955 220)">
+<rect width="310" height="100" fill="white" stroke="#254563"/>
+<rect width="310" height="40" fill="#254563"/>
+<text class="title" x="14" y="27">CupoLlenoException</text>
+<path d="M0 54h310" stroke="#bbcad6"/>
+<text x="14" y="76">+ CupoLlenoException(String)</text>
+</g>
+<g transform="translate(35 290)">
+<rect width="320" height="144" fill="white" stroke="#006956"/>
+<rect width="320" height="40" fill="#006956"/>
+<text class="title" x="14" y="27">Validaciones  {final}</text>
+<path d="M0 54h320" stroke="#bbcad6"/>
+<text x="14" y="76">+ $ validarTexto() : String</text>
+<text x="14" y="98">+ $ validarCorreo() : String</text>
+<text x="14" y="120">+ $ validarImportePositivo() : int</text>
+</g>
+<path d="M355 145H460" stroke="#254563" fill="none" stroke-width="1.6" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<text class="label" x="385" y="134">crea</text>
+<path d="M840 265H955" stroke="#254563" fill="none" stroke-width="1.6" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<text class="label" x="874" y="255">lanza</text>
+<path d="M1110 220V163" stroke="#254563" fill="none" stroke-width="1.6" marker-end="url(#tri)" />
+<text class="label" x="0" y="0">
+</text>
+<path d="M460 359H355" stroke="#254563" fill="none" stroke-width="1.6" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<text class="label" x="391" y="350">usa</text>
+<g transform="translate(35 540)">
+<rect width="320" height="210" fill="white" stroke="#254563"/>
+<rect width="320" height="40" fill="#254563"/>
+<text class="title" x="14" y="27">Persona  «abstracta»</text>
+<text x="14" y="64">− $ siguienteId : int</text>
+<text x="14" y="86">− id : int {final}</text>
+<text x="14" y="108">− nombre, correo : String</text>
+<path d="M0 120h320" stroke="#bbcad6"/>
+<text x="14" y="142">+ getId() : int {final}</text>
+<text x="14" y="164">+ setNombre(), setCorreo()</text>
+<text x="14" y="186">+ obtenerResumen() : String {abstracto}</text>
+</g>
+<g transform="translate(35 850)">
+<rect width="320" height="144" fill="white" stroke="#254563"/>
+<rect width="320" height="40" fill="#254563"/>
+<text class="title" x="14" y="27">Entrenador</text>
+<text x="14" y="64">− especialidad : String</text>
+<path d="M0 76h320" stroke="#bbcad6"/>
+<text x="14" y="98">+ setEspecialidad(String)</text>
+<text x="14" y="120">+ obtenerResumen() : String</text>
+</g>
+<g transform="translate(460 540)">
+<rect width="380" height="166" fill="white" stroke="#254563"/>
+<rect width="380" height="40" fill="#254563"/>
+<text class="title" x="14" y="27">Socio</text>
+<text x="14" y="64">− membresiaActual : Membresia</text>
+<path d="M0 76h380" stroke="#bbcad6"/>
+<text x="14" y="98">+ asignarMembresia(Membresia)</text>
+<text x="14" y="120">+ getMembresiaActual() : Membresia</text>
+<text x="14" y="142">+ obtenerResumen() : String</text>
+</g>
+<g transform="translate(955 540)">
+<rect width="310" height="276" fill="white" stroke="#254563"/>
+<rect width="310" height="40" fill="#254563"/>
+<text class="title" x="14" y="27">Pago</text>
+<text x="14" y="64">− $ siguienteId : int</text>
+<text x="14" y="86">− id : int</text>
+<text x="14" y="108">− socio : Socio</text>
+<text x="14" y="130">− membresia : Membresia</text>
+<text x="14" y="152">− montoCentavos : int</text>
+<text x="14" y="174">− fecha : LocalDate</text>
+<path d="M0 186h310" stroke="#bbcad6"/>
+<text x="14" y="208">+ getMontoCentavos() : int</text>
+<text x="14" y="230">+ getSocio() : Socio</text>
+<text x="14" y="252">+ getMembresia() : Membresia</text>
+</g>
+<g transform="translate(460 850)">
+<rect width="380" height="210" fill="white" stroke="#254563"/>
+<rect width="380" height="40" fill="#254563"/>
+<text class="title" x="14" y="27">Membresia</text>
+<text x="14" y="64">− $ siguienteId : int</text>
+<text x="14" y="86">− id, duracionDias : int</text>
+<text x="14" y="108">− nombre : String</text>
+<text x="14" y="130">− precioCentavos : int</text>
+<path d="M0 142h380" stroke="#bbcad6"/>
+<text x="14" y="164">+ getPrecioCentavos() : int</text>
+<text x="14" y="186">+ getDuracionDias() : int</text>
+</g>
+<path d="M460 630H355" stroke="#254563" fill="none" stroke-width="1.6" marker-end="url(#tri)" />
+<text class="label" x="378" y="618">
+</text>
+<path d="M195 850V750" stroke="#254563" fill="none" stroke-width="1.6" marker-end="url(#tri)" />
+<text class="label" x="205" y="805">hereda</text>
+<path d="M650 706V850" stroke="#254563" fill="none" stroke-width="1.6" marker-end="url(#arrow)" />
+<text class="label" x="660" y="815">0..1 actual</text>
+<path d="M955 625H840" stroke="#254563" fill="none" stroke-width="1.6" marker-end="url(#arrow)" />
+<text class="label" x="860" y="614">1 socio</text>
+<path d="M1110 816V950H840" stroke="#254563" fill="none" stroke-width="1.6" marker-end="url(#arrow)" />
+<text class="label" x="869" y="939">1 plan al pagar</text>
+<path d="M650 405V540" stroke="#254563" fill="none" stroke-width="1.6" marker-end="url(#arrow)" />
+<text class="label" x="660" y="518">0..50</text>
+<path d="M775 405V475H1110V540" stroke="#254563" fill="none" stroke-width="1.6" marker-end="url(#arrow)" />
+<text class="label" x="1120" y="520">0..200</text>
+<path d="M550 405V475H400V922H355" stroke="#254563" fill="none" stroke-width="1.6" marker-end="url(#arrow)" />
+<text class="label" x="409" y="895">0..4</text>
+<path d="M840 385H898V890H840" stroke="#254563" fill="none" stroke-width="1.6" marker-end="url(#arrow)" />
+<text class="label" x="905" y="878">0..10</text>
+<text x="35" y="1090">El triángulo apunta a la superclase. Las flechas continuas indican asociaciones y las discontinuas indican dependencias.</text>
+</svg>
+
+
